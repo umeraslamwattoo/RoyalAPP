@@ -1,0 +1,47 @@
+[
+    {
+        "name": "royallxcasino.net.pk (frontend)",
+        "host": "65.20.94.122",
+        "protocol": "ftp",
+        "port": 21,
+        "secure": true,
+        "secureOptions": {
+            "rejectUnauthorized": false
+        },
+        "username": "admin_royal_upload",
+        "password": "YOUR_FTP_PASSWORD",
+        "remotePath": "/public_html",
+        "uploadOnSave": true,
+        "ignore": [
+            ".vscode",
+            ".git",
+            ".DS_Store",
+            "*.zip",
+            "*.tar.gz"
+        ],
+        "context": "frontend"
+    },
+    {
+        "name": "royallxcasino.net.pk (backend)",
+        "host": "65.20.94.122",
+        "protocol": "ftp",
+        "port": 21,
+        "secure": true,
+        "secureOptions": {
+            "rejectUnauthorized": false
+        },
+        "username": "admin_royal_upload",
+        "password": "YOUR_FTP_PASSWORD",
+        "remotePath": "/backend",
+        "uploadOnSave": true,
+        "ignore": [
+            ".vscode",
+            ".git",
+            ".DS_Store",
+            "*.zip",
+            "*.tar.gz",
+            "install.sql"
+        ],
+        "context": "backend"
+    }
+]

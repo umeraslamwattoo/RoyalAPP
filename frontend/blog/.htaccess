@@ -1,0 +1,18 @@
+Options -Indexes
+RewriteEngine On
+
+# /blog/sitemap.xml and /blog/feed.xml
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^feed\.xml$ feed.php [L]
+
+# Listing pages: /blog/page/2/, /blog/category/payments/, /blog/category/payments/page/2/
+RewriteRule ^page/([0-9]+)/$ index.php?page=$1 [L,QSA]
+RewriteRule ^category/([a-z0-9-]+)/$ index.php?cat=$1 [L,QSA]
+RewriteRule ^category/([a-z0-9-]+)/page/([0-9]+)/$ index.php?cat=$1&page=$2 [L,QSA]
+
+# /blog/post-slug/  ->  single post
+RewriteRule ^([a-z0-9-]+)/$ post.php?slug=$1 [L,QSA]
+
+# Add the missing trailing slash (one clean URL per page)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^((category/[a-z0-9-]+/)?page/[0-9]+|category/[a-z0-9-]+|[a-z0-9-]+)$ %{REQUEST_URI}/ [R=301,L]

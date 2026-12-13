@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://royallxcasino.net.pk/sitemap.xml
+Sitemap: https://royallxcasino.net.pk/blog/sitemap.xml

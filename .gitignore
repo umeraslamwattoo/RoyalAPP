@@ -1,0 +1,9 @@
+# Secrets - share privately, never commit
+.vscode/sftp.json
+backend/config.php
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.zip
+*.tar.gz
